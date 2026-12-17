@@ -23,6 +23,7 @@
 }
 p, span, h1, h2, h3, h4, h5, h6, ul, ol, li, dl, dt, dd {
     color: var(--Kraft-lightest);
+    font-size: 1rem;
 }
 h1 {
     padding-top: 3rem;
@@ -100,10 +101,7 @@ nav {
     z-index: 4096;
 }
 main {
-    padding-top: 5rem;
-    padding-bottom: 4rem;
-    padding-left: 3rem;
-    padding-right: 3rem;
+    padding: 5rem 3rem 4rem;
     min-height: 100vh;
     background-image: url("/TrafkSite/Projects/SourceHop/Images/Projects/TrafkTux/vignette.png");
     background-position: center;
@@ -178,12 +176,12 @@ a.TrafkBubble:hover p {
 }
 
 .Header {
-    border-bottom: 5px solid var(--Kraft);
+    text-decoration: underline 3px var(--Kraft);
+    text-decoration-skip-ink: none;
 }
 
 img {
-    max-width: 85vw;
-    width: 100vw;
+    max-width: 5rem;
     height: auto;
     padding: 1.5rem;
 }
@@ -241,4 +239,30 @@ footer {
     .Images a img, .Images img {
         max-width: 100%;
     }
+}
+
+
+
+/*Those down here are Page specific CSS tags*/
+.List {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.ListRow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+
+.H1{
+    font-size: 3rem;
+}
+.H2 {
+    font-size: 2rem;
 }

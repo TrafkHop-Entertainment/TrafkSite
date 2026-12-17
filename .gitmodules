@@ -49,3 +49,9 @@
 [submodule "Projects/SourceHop/Videos"]
 	path = Projects/SourceHop/Videos
 	url = git@github.com:TrafkHop-Entertainment/SourceHop-Videos.git
+[submodule "Projects/Contributions/3Beans3D"]
+	path = Projects/Contributions/3Beans3D
+	url = git@github.com:HoppiTex/3Beans3D.git
+[submodule "Projects/CubeVerse"]
+	path = Projects/CubeVerse
+	url = git@github.com:TrafkHop-Entertainment/CubeVerse.git
