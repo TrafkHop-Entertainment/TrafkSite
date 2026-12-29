@@ -55,3 +55,6 @@
 [submodule "Projects/CubeVerse"]
 	path = Projects/CubeVerse
 	url = git@github.com:TrafkHop-Entertainment/CubeVerse.git
+[submodule "Projects/TrafkLLM"]
+	path = Projects/TrafkLLM
+	url = git@github.com:TrafkHop-Entertainment/TrafkLLM.git
