@@ -7,9 +7,6 @@
 [submodule "Projects/SourceHop/Documents"]
 	path = Projects/SourceHop/Documents
 	url = git@github.com:TrafkHop-Entertainment/SourceHop-Documents.git
-[submodule "Projects/SourceHop/GodotScenes"]
-	path = Projects/SourceHop/GodotScenes
-	url = git@github.com:TrafkHop-Entertainment/SourceHop-GodotScenes.git
 [submodule "Projects/SourceHop/Code"]
 	path = Projects/SourceHop/Code
 	url = git@github.com:TrafkHop-Entertainment/SourceHop-Code.git
@@ -58,6 +55,3 @@
 [submodule "Projects/TrafkLLM"]
 	path = Projects/TrafkLLM
 	url = git@github.com:TrafkHop-Entertainment/TrafkLLM.git
-[submodule "Projects/SourceHop/SourceHop-Shaders"]
-	path = Projects/SourceHop/SourceHop-Shaders
-	url = git@github.com:TrafkHop-Entertainment/SourceHop-Shaders.git
